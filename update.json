@@ -1,1 +1,1 @@
-{"version":"1.0.9","url":"https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg","notes":"Sign-in is now bound to the copy of APPEAR that started it, and X sign-in tells you to use your own keys."}
+{"version": "1.0.10", "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg", "notes": "You can now pick the AI that writes captions: Claude, OpenAI, Gemini, Ollama or LM Studio on this Mac, or a custom service."}
