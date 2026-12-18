@@ -1,1 +1,5 @@
-{"version": "1.0.12", "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg", "notes": "Self-adapting platforms: APPEAR pauses a platform when it changes its API and keeps its rules fresh from a feed. Posts can go out while your Mac is off through your own server."}
+{
+  "version": "1.0.14",
+  "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg",
+  "notes": "Failures explain themselves with a cause and a next step. Captions show what they were told to follow, and learn your voice from posts you wrote. Morning digest of what goes out today."
+}
