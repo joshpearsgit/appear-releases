@@ -1,0 +1,144 @@
+{
+ "rules": [
+  {
+   "id": "instagram.captionLinks",
+   "platform": "instagram",
+   "kind": "hard",
+   "clickable": false,
+   "note": "Instagram caption links are not clickable. End with 'Link in bio.'",
+   "source": "Meta, Instagram help",
+   "checked": "2026-11-30",
+   "confidence": "high",
+   "reviewAfterDays": 90
+  },
+  {
+   "id": "tiktok.captionLinks",
+   "platform": "tiktok",
+   "kind": "hard",
+   "clickable": false,
+   "note": "TikTok caption links are not clickable. Bio link needs 1,000 followers or a business account.",
+   "source": "TikTok help",
+   "checked": "2026-11-30",
+   "confidence": "high",
+   "reviewAfterDays": 90
+  },
+  {
+   "id": "youtubeShorts.captionLinks",
+   "platform": "youtubeShorts",
+   "kind": "hard",
+   "clickable": false,
+   "note": "Shorts description and comment links are not clickable.",
+   "source": "YouTube help",
+   "checked": "2026-11-30",
+   "confidence": "high",
+   "reviewAfterDays": 90
+  },
+  {
+   "id": "x.mediaLinkPlacement",
+   "platform": "x",
+   "kind": "guidance",
+   "placement": "reply",
+   "note": "On video and photo posts the link goes in a reply. Any API post that contains a URL costs 20 cents, a reply included, so the reply way costs about 21.5 cents (1.5 for the post plus 20 for the reply) and a link in the post costs 20.",
+   "source": "X API pricing (docs.x.com), rechecked Dec 1 2026",
+   "checked": "2026-12-01",
+   "confidence": "high",
+   "reviewAfterDays": 60
+  },
+  {
+   "id": "threads.maxLinks",
+   "platform": "threads",
+   "kind": "hard",
+   "max": 5,
+   "note": "Threads refuses a post with more than 5 links.",
+   "source": "Threads API docs",
+   "checked": "2026-11-30",
+   "confidence": "high",
+   "reviewAfterDays": 90
+  },
+  {
+   "id": "facebook.monthlyLinkCap",
+   "platform": "facebook",
+   "kind": "guidance",
+   "max": 2,
+   "note": "Free-tier Pages: 2 organic posts or comments with links a month (Meta One). Meta says it may not apply to every Page, so APPEAR only warns.",
+   "source": "Meta One announcement, Sep 2026",
+   "checked": "2026-11-30",
+   "confidence": "medium",
+   "reviewAfterDays": 45
+  },
+  {
+   "id": "x.linkFrequency",
+   "platform": "x",
+   "kind": "guidance",
+   "every": 3,
+   "note": "To keep X API cost down (any post with a URL is 20 cents, a reply included), only 1 in every N X video and photo posts that end with 'Link in the reply.' carries the link. The rest go out ending 'Link in bio.' Set every to 1 to link every post.",
+   "source": "X API pricing, docs.x.com",
+   "checked": "2026-12-01",
+   "confidence": "high",
+   "reviewAfterDays": 90
+  },
+  {
+   "id": "instagram.rankingSignals",
+   "platform": "instagram",
+   "kind": "guidance",
+   "note": "Reels rank on watch time first, then sends per reach (DMs), then likes per reach. Use 3 to 5 relevant hashtags and put the topic words in the caption itself.",
+   "source": "Adam Mosseri via Buffer and Sprout Social, Oct 2026",
+   "checked": "2026-12-01",
+   "confidence": "high",
+   "reviewAfterDays": 60,
+   "maxTags": 5
+  },
+  {
+   "id": "youtubeShorts.rankingSignals",
+   "platform": "youtubeShorts",
+   "kind": "guidance",
+   "note": "Shorts are judged on viewed versus swiped away and on retention. The first seconds decide it. Read the Viewed vs Swiped Away number in Studio after each post.",
+   "source": "YouTube Help metric definitions via vidIQ",
+   "checked": "2026-12-01",
+   "confidence": "medium",
+   "reviewAfterDays": 60
+  },
+  {
+   "id": "linkedin.externalLinks",
+   "platform": "linkedin",
+   "kind": "guidance",
+   "note": "Sources disagree on links in a feed post: most report a reach penalty (figures from 19 to 60 percent), one 2026 guide reports none. Not settled, so treat it as a test, not a rule. Native video and documents are favored.",
+   "source": "Hootsuite, SocialPilot, Bulldog Reporter, WhiteHat SEO (conflicting)",
+   "checked": "2026-12-01",
+   "confidence": "low",
+   "reviewAfterDays": 30
+  },
+  {
+   "id": "threads.topicTag",
+   "platform": "threads",
+   "kind": "guidance",
+   "note": "One relevant topic tag per post routes it to people interested in that topic. Replies count more than likes, and the first hour sets the ceiling.",
+   "source": "Meta statement via Sendible and SocialPilot, 2026",
+   "checked": "2026-12-01",
+   "confidence": "medium",
+   "reviewAfterDays": 60,
+   "maxTags": 1
+  },
+  {
+   "id": "tiktok.searchKeywords",
+   "platform": "tiktok",
+   "kind": "guidance",
+   "note": "TikTok reads captions, spoken words and on-screen text for search. Watch time and completion lead the ranking. Put the real search phrase in the caption and on screen.",
+   "source": "Hootsuite, Nov 2026",
+   "checked": "2026-12-01",
+   "confidence": "medium",
+   "reviewAfterDays": 60,
+   "maxTags": 5
+  },
+  {
+   "id": "facebook.originality",
+   "platform": "facebook",
+   "kind": "guidance",
+   "note": "Facebook favors original video and lowers reach for reposts and lightly edited copies, and it fingerprints each video and tracks which Page uploaded it first. Upload to Facebook directly, not a watermarked copy from another app.",
+   "source": "Meta, Mar 2026 (about.fb.com)",
+   "checked": "2026-12-01",
+   "confidence": "high",
+   "reviewAfterDays": 90
+  }
+ ]
+}
