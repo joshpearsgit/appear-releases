@@ -1,5 +1,5 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.17",
   "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg",
-  "notes": "A new Dashboard with a status line, week-over-week totals, platform blockers and saved post ideas. Results by post open six at a time. Setup now includes a platform picker and a server step. Fixes the Pipeline counts and the YouTube sign-in warning that stayed after reconnecting."
+  "notes": "Switching brands lands on the Dashboard, and Settings opens on Brand. The menu sits on the right with the logo and brand picker on the left, and folds into a hamburger menu on small screens. The About page now explains the Dashboard."
 }
