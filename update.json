@@ -1,5 +1,5 @@
 {
-  "version": "1.0.17",
+  "version": "1.0.18",
   "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg",
-  "notes": "Switching brands lands on the Dashboard, and Settings opens on Brand. The menu sits on the right with the logo and brand picker on the left, and folds into a hamburger menu on small screens. The About page now explains the Dashboard."
+  "notes": "The Tests section on the Dashboard is now a fold, closed by default."
 }
