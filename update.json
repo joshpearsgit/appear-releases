@@ -1,5 +1,1 @@
-{
-  "version": "1.0.18",
-  "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg",
-  "notes": "The Tests section on the Dashboard is now a fold, closed by default."
-}
+{"version":"1.0.19","url":"https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg","notes":"The update banner now only links to APPEAR releases on GitHub."}
