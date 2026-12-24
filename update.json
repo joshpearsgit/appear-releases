@@ -1,5 +1,5 @@
 {
-  "version": "1.0.24",
+  "version": "1.0.25",
   "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg",
-  "notes": "Phone gateway (off by default): pair an iPhone from Settings > Accounts. New Content goal and Format on every post, with captions written to match. Dashboard, page headers, cards and the Calendar share one look, and the app now works at phone width. Fixed garbled characters in notifications."
-}\n
+  "notes": "Phone and desktop stay in sync: dismissed alerts carry over both ways, and the phone can use your AI key when the Mac is off. New post screen uses dropdowns for goal and format, with clearer Media, Text and Poll choices and a loading bar for photos and videos. Fixes for long video picks, trashing posts from the phone, and jumpy cards on touch screens."
+}
