@@ -1,5 +1,5 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg",
-  "notes": "Videos over 100 MB or wider than 1920 can be shrunk to a smaller copy before posting. A loading bar and progress text on the launch screen. Cleaner cropper layout. Settings, data and schedule now sync to your server. Status icons turn green when a post is approved. On the phone, each post opens as its own page."
+  "notes": "New posts can start from a topic or keyword: type one above Suggest content and get ideas on it. On the phone, the post list lives on the Posts page, each post opens as its own page, and deleting a post returns you to the list. Videos over 100 MB can be shrunk to a smaller copy before posting."
 }
