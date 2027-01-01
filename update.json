@@ -1,5 +1,5 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "url": "https://github.com/joshpearsgit/appear-releases/releases/latest/download/APPEAR-AppleSilicon.dmg",
-  "notes": "Cleaner screens: a maintenance notice you could not act on is gone, and so is a note on Instagram Reel covers that did not help you post. LinkedIn link guidance is updated to match what is actually known."
+  "notes": "Posts now go out from your own server with your Mac off, on every platform including TikTok and X. APPEAR also checks and renews your sign-ins in the background, so a post is far less likely to fail on an expired login."
 }
